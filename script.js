@@ -1,15 +1,5 @@
 let wrapper = document.querySelector(".wrapper");
-let intersection = document.querySelector(".intersection");
 const spinner = document.querySelector(".wrapper i");
-
-const show = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      images();
-    }
-  });
-});
-show.observe(intersection);
 
 let page = 1;
 let isloading = false;
@@ -46,3 +36,8 @@ function displaydata(data) {
     wrapper.append(image);
   });
 }
+window.addEventListener("scroll", () => {
+  if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 200) {
+    images();
+  }
+});

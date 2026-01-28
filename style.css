@@ -3,12 +3,12 @@
   padding: 0;
   box-sizing: border-box;
 }
-h4{
-    font-size: 40px;
-    font-weight: bold;
-    display: flex;
-    justify-content: center;
-    text-decoration: underline blue double 3px;
+h4 {
+  font-size: 40px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  text-decoration: underline blue double 3px;
 }
 
 body {
@@ -27,7 +27,7 @@ body {
   object-fit: cover;
   border-radius: 10px;
 }
-.wrapper i{
+.wrapper i {
   position: fixed;
   top: 70%;
   left: 50%;
