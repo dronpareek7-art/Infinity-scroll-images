@@ -9,7 +9,6 @@ const show = new IntersectionObserver((entries) => {
     }
   });
 });
-
 show.observe(intersection);
 
 let page = 1;
@@ -47,9 +46,3 @@ function displaydata(data) {
     wrapper.append(image);
   });
 }
-
-// window.addEventListener("scroll", () => {
-//   if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 200) {
-//     images();
-//   }
-// });
